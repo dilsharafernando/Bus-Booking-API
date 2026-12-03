@@ -1,0 +1,10 @@
+body {
+    background-color: #212529 !important;
+    color: #ffffff;
+}
+
+.card {
+    background-color: #2b3035;
+    color: #ffffff;
+    border: 1px solid #495057;
+}
