@@ -27,7 +27,10 @@
 
         <!-- 1. SEARCH BUSES -->
         <div class="card p-4 mb-4">
-            <h4 class="mb-3">1. Search Buses</h4>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="mb-0">1. Search Buses</h4>
+                <input type="button" class="btn btn-outline-light btn-sm" value="All Buses" onclick="LoadAllBusesOnAction()">
+            </div>
             <div class="row g-3">
                 <div class="col-md-4">
                     <label class="form-label">From Location</label>
@@ -47,19 +50,21 @@
             </div>
 
             <!-- Search Results Table -->
-            <table class="table table-dark table-striped mt-4">
-                <thead>
-                    <tr>
-                        <th>Schedule ID</th>
-                        <th>Bus Name</th>
-                        <th>Vehicle No</th>
-                        <th>Price</th>
-                        <th>Total Seats</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
-                <tbody id="tblBuses"></tbody>
-            </table>
+            <div class="table-responsive mt-4">
+                <table class="table table-dark table-striped mb-0">
+                    <thead>
+                        <tr>
+                            <th>Schedule ID</th>
+                            <th>Bus Name</th>
+                            <th>Vehicle No</th>
+                            <th>Price</th>
+                            <th>Total Seats</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tblBuses"></tbody>
+                </table>
+            </div>
         </div>
 
         <!-- 2. BOOK TICKET & 3. VIEW BOOKINGS -->
@@ -108,18 +113,20 @@
                         <h4 class="mb-0">3. All Bookings</h4>
                         <input type="button" class="btn btn-outline-light btn-sm" value="Load Bookings" onclick="LoadBookingsOnAction()">
                     </div>
-                    <table class="table table-dark table-striped">
-                        <thead>
-                            <tr>
-                                <th>Booking ID</th>
-                                <th>Schedule ID</th>
-                                <th>Passenger</th>
-                                <th>Seat No</th>
-                                <th>Action</th>
-                            </tr>
-                        </thead>
-                        <tbody id="tblBookings"></tbody>
-                    </table>
+                    <div class="table-responsive">
+                        <table class="table table-dark table-striped mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Booking ID</th>
+                                    <th>Schedule ID</th>
+                                    <th>Passenger</th>
+                                    <th>Seat No</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tblBookings"></tbody>
+                        </table>
+                    </div>
                 </div>
             </div>
         </div>
